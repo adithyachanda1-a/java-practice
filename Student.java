@@ -33,4 +33,9 @@ public class Student {
     public void display() {
         System.out.printf("%-10d %-20s %-5d%n", id, name, age);
     }
+
+    @Override
+    public String toString() {
+        return id + "," + name + "," + age;
+    }
 }

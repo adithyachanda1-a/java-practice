@@ -1,33 +1,31 @@
 # Student Management System (Core Java)
 
-A simple console-based Student Management System developed using Core Java.
+## Description
+
+A console-based Student Management System developed using Core Java.
+The application allows users to manage student records with CRUD operations
+and stores data permanently using file handling.
 
 ## Features
 
-- Add Student
-- View All Students
-- Search Student by ID
-- Delete Student
+- Add new students
+- View all students
+- Search student by ID
+- Search student by name
+- Update student details
+- Delete student records
+- Sort students by name
+- Count total students
+- Automatic data saving and loading
+- Exception handling for invalid inputs
 
 ## Technologies Used
 
 - Java
-- OOP
-- ArrayList
+- OOP Concepts
+- ArrayList Collection
+- File Handling
+- Exception Handling
+- Java 8 Features
 
-## How to Run
-
-Compile:
-```bash
-javac *.java
-```
-
-Run:
-```bash
-java Main
-```
-
-## Author
-
-Adithya Chanda
-
+## Project Structure
